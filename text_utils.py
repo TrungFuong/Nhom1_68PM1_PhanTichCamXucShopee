@@ -18,7 +18,7 @@ TEENCODE = {
 
 
 def emoji_to_word(text):
-    # Thư viện emoji tự nhận ra tất cả emoji
+    #thư viện emoji tự nhận ra tất cả emoji
     return emoji.replace_emoji(
         text, replace=lambda e, data: " emo_" + data["en"].strip(":").replace("-", "_").lower() + " ")
 
