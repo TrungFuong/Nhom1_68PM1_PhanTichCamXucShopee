@@ -1,0 +1,18 @@
+# Môi trường ảo
+venv/
+.venv/
+env/
+
+# File Python tự sinh
+__pycache__/
+*.pyc
+
+# Jupyter tự sinh
+.ipynb_checkpoints/
+
+# Editor / hệ điều hành
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store
